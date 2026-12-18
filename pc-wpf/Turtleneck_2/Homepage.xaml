@@ -1,0 +1,66 @@
+﻿<Page x:Class="Turtleneck_2.Homepage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:Turtleneck_2"
+      mc:Ignorable="d" 
+      d:DesignHeight="600" d:DesignWidth="500"
+      Title="Homepage">
+
+    <Grid Background="White">
+        <Image Source="/Image/image.jpg" 
+               HorizontalAlignment="Center" 
+               VerticalAlignment="Center"
+               Height="250"
+               Margin="0 0 0 70"/>
+        <TextBlock Text="거북목 교정기" 
+                   FontSize="45" FontWeight="Bold" 
+                   VerticalAlignment="Top" 
+                   HorizontalAlignment="Center" 
+                   Margin="0 50 0 0" />
+        <Button x:Name="start" 
+                Content="시작" 
+                FontSize="25" FontWeight="Bold" 
+                VerticalAlignment="Bottom" 
+                HorizontalAlignment="Left"
+                Height="70" Width="150"
+                BorderBrush="White" Foreground="White" 
+                Background="MediumPurple" 
+                Click="Start_Click_1" 
+                Margin="50,0,0 100">
+            <Button.Resources>
+                <Style TargetType="Border">
+                    <Setter Property="CornerRadius" Value="15"/>
+                </Style>
+            </Button.Resources>
+        </Button>
+        <Button x:Name="method" Content="방법" 
+                FontSize="25" FontWeight="Bold" 
+                VerticalAlignment="Bottom" 
+                HorizontalAlignment="Right" 
+                Height="70" Width="150"
+                BorderBrush="White" Foreground="White" 
+                Background="MediumPurple" Click="method_Click" 
+                Margin="0,0,50,100">
+            <Button.Resources>
+                <Style TargetType="Border">
+                    <Setter Property="CornerRadius" Value="15"/>
+                </Style>
+            </Button.Resources>
+        </Button>
+        <Button x:Name="data"  Content="데이터 분석"
+        FontSize="30" FontWeight="Bold" 
+        VerticalAlignment="Bottom" HorizontalAlignment="Center"
+        Height="80" Width="300"
+        BorderBrush="White" Foreground="White" 
+        Background="MediumPurple" 
+        Click="data_Click" Margin="10">
+            <Button.Resources>
+                <Style TargetType="Border">
+                    <Setter Property="CornerRadius" Value="15"/>
+                </Style>
+            </Button.Resources>
+        </Button>
+    </Grid>
+</Page>

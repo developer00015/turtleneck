@@ -1,0 +1,60 @@
+﻿<Page x:Class="Turtleneck_2.method.wearing"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:Turtleneck_2.method"
+      mc:Ignorable="d" 
+      d:DesignHeight="600" d:DesignWidth="500"
+      Title="wearing">
+
+    <Grid Background="White">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="1*"></RowDefinition>
+            <RowDefinition Height="4*"></RowDefinition>
+        </Grid.RowDefinitions>
+
+        <Grid Grid.Row="0">
+            <TextBlock Text="착용 방법"
+                       VerticalAlignment="Top" 
+                       HorizontalAlignment="Center" 
+                       FontWeight="Bold" FontSize="40" 
+                       Margin="0,57,0,0"></TextBlock>
+        </Grid>
+
+        <Grid Grid.Row="1">
+            <TextBlock Text="▲ 거북목 교정기" 
+                       FontSize="20" 
+                       TextWrapping="Wrap" 
+                       VerticalAlignment="Top" 
+                       HorizontalAlignment="Left" 
+                       Margin="80,210,0,0"/>
+            <TextBlock 
+                Text="• 거북목 교정기를 목(경추 7번) 뒤에 붙인다." 
+                FontSize="22" TextWrapping="Wrap" 
+                VerticalAlignment="Bottom" 
+                Margin="10,0,0,91" 
+                Grid.Row="1"/>
+            <TextBlock 
+                Text="• 밴드의 벨크로를 이용해 자신의 목 둘레에 맞춰 조절해서 붙인다." 
+                FontSize="22" TextWrapping="Wrap" 
+                VerticalAlignment="Bottom" 
+                Margin="10,0,0,25" 
+                Grid.Row="1"/>
+            <Button x:Name="neck7" 
+                    Content="경추 7번?" 
+                    FontSize="13" FontWeight="Bold" 
+                    VerticalAlignment="Bottom" 
+                    HorizontalAlignment="Right" 
+                    Height="25" Width="80" 
+                    BorderBrush="White" Foreground="White" Background="Gray" Click="neck7_Click" Margin="0,0,205,125">
+                <Button.Resources>
+                    <Style TargetType="Border">
+                        <Setter Property="CornerRadius" Value="5"/>
+                    </Style>
+                </Button.Resources>
+            </Button>
+        </Grid>
+    </Grid>
+
+</Page>

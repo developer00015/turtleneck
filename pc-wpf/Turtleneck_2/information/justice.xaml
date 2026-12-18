@@ -1,0 +1,40 @@
+﻿<Page x:Class="Turtleneck_2.information.justice"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:Turtleneck_2.information"
+      mc:Ignorable="d" 
+      d:DesignHeight="600" d:DesignWidth="500"
+      Title="justice">
+
+    <Grid Background="White">
+        <Grid.RowDefinitions>
+            <RowDefinition ></RowDefinition>
+            <RowDefinition ></RowDefinition>
+        </Grid.RowDefinitions>
+
+        <Grid Grid.Row="0">
+            <TextBlock Text="거북목 증후군이란?"
+                       FontSize="30" FontWeight="Bold" 
+                       HorizontalAlignment="Center" 
+                       Margin="0 20 0 0"/>
+        </Grid>
+        <Grid  
+             Grid.Row="1"
+             VerticalAlignment="Bottom" >
+            <TextBlock 
+                Text="• 거북목 증후군은 잘못된 자세로 인해 목, 어깨의 근육과 인대가 늘어나 통증이 생기는 증상을 의미한다." 
+                FontSize="18" TextWrapping="Wrap" />
+            <TextBlock 
+                Text="• 거북이가 목을 뺀 상태와 비슷하다 하여 거북목 증후군이라는 이름이 붙여짐. " 
+                FontSize="18" TextWrapping="Wrap" Margin="0,61,0,0"/>
+            <TextBlock 
+                Text="• 거북목 자세는 아래쪽 목뼈는 과하게 구부러지는 방향으로 배열되고 위쪽 목뼈와 머리뼈는 머리를 젖히는 방향으로 배열되어 전체적으로 목뼈 전만이 소실되고 머리가 숙여지지 않은 상태에서 고개가 앞으로 빠진 자세이다. " 
+                FontSize="18 " TextWrapping="Wrap" Margin="0,112,0,0"/>
+            <TextBlock 
+                Text="• 이러한 자세로 발생하는 장애는 생각보다 크고 교정이 어렵다." 
+                FontSize="18" TextWrapping="Wrap" Margin="0,224,0,0"/>
+        </Grid>
+    </Grid>
+</Page>

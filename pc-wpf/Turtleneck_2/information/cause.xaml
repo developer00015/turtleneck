@@ -1,0 +1,28 @@
+﻿<Page x:Class="Turtleneck_2.information.cause"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:Turtleneck_2.information"
+      mc:Ignorable="d" 
+      d:DesignHeight="600" d:DesignWidth="500"
+      Title="cause">
+
+    <Grid Background="White">
+        <TextBlock Text="원인" 
+                       FontSize="30" FontWeight="Bold" 
+                       VerticalAlignment="Top" 
+                       HorizontalAlignment="Center" 
+                       Margin="0,100,0,0" />
+        <TextBlock Text="• 장시간 머리가 앞으로, 또 아래로 향하는 자세가 지속되면 목과 어깨의 근육, 척추에 무리가 생겨 통증 발생한다." 
+               FontSize="18" 
+               TextWrapping="Wrap" 
+               VerticalAlignment="Bottom" 
+               Margin="0,0,0,100" />
+        <TextBlock Text="• 이러한 자세가 반복되면 근육이나 뼈가 굳어지고 통증을 유발한다." 
+               FontSize="18" 
+               TextWrapping="Wrap" 
+               VerticalAlignment="Bottom" 
+               Margin="0,0,0,10"/>
+    </Grid>
+</Page>

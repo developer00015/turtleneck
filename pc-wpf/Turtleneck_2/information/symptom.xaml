@@ -1,0 +1,44 @@
+﻿<Page x:Class="Turtleneck_2.information.symptom"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:Turtleneck_2.information"
+      mc:Ignorable="d" 
+      d:DesignHeight="600" d:DesignWidth="500"
+      Title="symptom">
+
+    <Grid Background="White">
+        <Grid.RowDefinitions>
+            <RowDefinition ></RowDefinition>
+            <RowDefinition ></RowDefinition>
+        </Grid.RowDefinitions>
+
+        <Grid Grid.Row="0">
+            <TextBlock Text="증상" 
+           FontSize="30" FontWeight="Bold" 
+           VerticalAlignment="Top" 
+           HorizontalAlignment="Center" 
+           Margin="0,20,0,0"></TextBlock>
+            <Image Source="/Image/image4.jpg" 
+                   Height="200" 
+                   HorizontalAlignment="Center" 
+                   Margin="0,70,0,0"></Image>
+        </Grid>
+        <Grid Grid.Row="1"
+              VerticalAlignment="Bottom" >
+            <TextBlock Text="• 목덜미와 어깨가 뻐근하고 어깨 근육이 많이 뭉친다."
+                       FontSize="18" TextWrapping="Wrap" 
+                       Margin="0,50,0,0"/>
+            <TextBlock Text="• 두통이 생기고 쉽게 피곤해진다. 드물게는 불면증이나 어지럼증이 나타나기도 한다." 
+                       FontSize="18" TextWrapping="Wrap" 
+                       Margin="0,100,0,0"/>
+            <TextBlock Text="• 작업 능률과 학습 능률이 떨어지고 과민해진다." 
+                       FontSize="18" TextWrapping="Wrap" 
+                       Margin="0,150,0,0" />
+            <TextBlock Text="• 이러한 통증은 수면을 방해해서 피로해지는 등 일상 생활에 지장을 줄 가능성이 있다." 
+                       FontSize="18" TextWrapping="Wrap" 
+                       Margin="0,200,0,0" />
+        </Grid>
+    </Grid>
+</Page>

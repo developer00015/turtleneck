@@ -1,0 +1,68 @@
+﻿<Page x:Class="Turtleneck_2.information.information"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:Turtleneck_2.information"
+      mc:Ignorable="d" 
+      d:DesignHeight="600" d:DesignWidth="1050"
+      Title="information">
+
+    <Grid Background="White">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="1*"></RowDefinition>
+            <RowDefinition Height="1*"></RowDefinition>
+            <RowDefinition Height="1*"></RowDefinition>
+        </Grid.RowDefinitions>
+
+        <Grid Grid.Row="0">
+            <Button x:Name="justice" Grid.Column="0" 
+                    VerticalAlignment="Bottom" 
+                    HorizontalAlignment="Center"
+                    Height="80" Width="300" 
+                    BorderBrush="White" Background="MediumPurple" 
+                    Foreground="White" FontSize="30" 
+                    FontWeight="Bold" Content="정의" 
+                    Click="justice_Click" Margin="0 40 ">
+                <Button.Resources>
+                    <Style TargetType="Border">
+                        <Setter Property="CornerRadius" Value="15"/>
+                    </Style>
+                </Button.Resources>
+            </Button>
+        </Grid>
+        <Grid Grid.Row="1">
+            <Button x:Name="cause" Grid.Column="1" 
+                    VerticalAlignment="Bottom" 
+                    HorizontalAlignment="Center"
+                    Height="80" Width="300" 
+                    BorderBrush="White" Background="MediumPurple" 
+                    Foreground="White" 
+                    FontSize="30" FontWeight="Bold" 
+                    Content="원인" Click="cause_Click"
+                    Margin="0 0 0 40">
+                <Button.Resources>
+                    <Style TargetType="Border">
+                        <Setter Property="CornerRadius" Value="15"/>
+                    </Style>
+                </Button.Resources>
+            </Button>
+        </Grid>
+        <Grid Grid.Row="2">
+            <Button x:Name="symptom" Grid.Column="2" 
+                    VerticalAlignment="Bottom" 
+                    HorizontalAlignment="Center"
+                    Height="80" Width="300" 
+                    BorderBrush="White" Background="MediumPurple" 
+                    Foreground="White" FontSize="30" 
+                    FontWeight="Bold" Content="증상" 
+                    Click="symptom_Click" Margin="0 0 0 40">
+                <Button.Resources>
+                    <Style TargetType="Border">
+                        <Setter Property="CornerRadius" Value="15"/>
+                    </Style>
+                </Button.Resources>
+            </Button>
+        </Grid>
+    </Grid>
+</Page>
